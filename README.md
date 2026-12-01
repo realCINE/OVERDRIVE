@@ -1,6 +1,6 @@
 # Overdrive
 
-**Die PC-Software von PlaniGames** – PC aufräumen, Treiber und Diagnose, FPS-Overlay und Benchmark, Overclocking,
+**Die PC-Software von PLANIGAMES** – PC aufräumen, Treiber und Diagnose, FPS-Overlay und Benchmark, Overclocking,
 Sound Studio, Cam Studio und Stream Studio für Twitch. Alles in einer App.
 
 ## ⬇️ Download
@@ -25,4 +25,4 @@ Alle Versionen und Neuerungen: [Releases](https://github.com/realCINE/Overdrive/
 
 Fragen, Fehler, Ideen: **hello@planigames.com** · [planigames.com](https://planigames.com)
 
-© 2026 PlaniGames. Der Quellcode ist nicht öffentlich – dieses Repository enthält nur die fertigen Versionen.
+© 2026 PLANIGAMES. Der Quellcode ist nicht öffentlich – dieses Repository enthält nur die fertigen Versionen.
