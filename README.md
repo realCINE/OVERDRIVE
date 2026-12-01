@@ -1,7 +1,19 @@
 # Overdrive
 
-**Die PC-Software von PLANIGAMES** – PC aufräumen, Treiber und Diagnose, FPS-Overlay und Benchmark, Overclocking,
-Sound Studio, Cam Studio und Stream Studio für Twitch. Alles in einer App.
+**Die All-in-one-PC-Software von PLANIGAMES.**
+
+Overdrive ist ein privates Projekt. Ich baue es vor allem für mich selbst – aber wenn du so etwas suchst, bist du hier richtig:
+
+- 🧹 **Ein richtig guter Cleaner** – Speicherplatz freigeben, Reste und Caches weg, Autostart entrümpeln
+- 🔍 **Echter Einblick in deinen PC** – Temperaturen, Treiber, Diagnose, was bremst und warum
+- ⚡ **Einfaches Overclocking** – sichere Profile für deine Grafikkarte, mit einem Klick zurück
+- 🎙️ **Mikrofon perfekt einstellen** – Pegel, Rauschunterdrückung und Gate automatisch
+- 📷 **Webcam optimieren** – flüssige 30 FPS, kein Flimmern, Farb-Looks wie beim Film
+- 🎮 **FPS-Overlay und Benchmark** für deine Spiele
+- 📺 **Stream Studio für Twitch** – Alerts, Chat, Ziele, Abspann und OBS-Einrichtung
+- 🌌 **Sieht dabei gut aus** – Glas-Look und animierte Hintergründe wie Nordlicht, Galaxie oder Synthwave
+
+Und das alles schlank: Overdrive frisst wenig Arbeitsspeicher und läuft auf Wunsch leise im Infobereich.
 
 ## ⬇️ Download
 
@@ -9,20 +21,24 @@ Sound Studio, Cam Studio und Stream Studio für Twitch. Alles in einer App.
 
 1. ZIP herunterladen und in einen Ordner entpacken (z. B. `Dokumente\Overdrive`).
 2. `Overdrive.exe` starten.
-3. Fehlt auf deinem PC die **.NET 10 Desktop Runtime**, bietet Windows sie beim ersten Start an – einmal installieren, fertig.
+3. Fehlt die **.NET 10 Desktop Runtime**, bietet Windows sie beim ersten Start an – einmal installieren, fertig.
 
-Windows fragt beim Start nach Administratorrechten – die braucht Overdrive für Sensoren, Treiber und das FPS-Overlay.
-Weil die App (noch) nicht signiert ist, kann SmartScreen „Unbekannter Herausgeber“ anzeigen: *Weitere Informationen › Trotzdem ausführen*.
+**Gut zu wissen:** Overdrive fragt beim Start nach Administratorrechten – die braucht es für Sensoren, Treiber und das FPS-Overlay.
+Weil die App (noch) nicht signiert ist, zeigt Windows eventuell „Unbekannter Herausgeber“: *Weitere Informationen › Trotzdem ausführen*.
 
 ## 🔄 Updates
 
-Overdrive sucht nach dem Start selbst nach neuen Versionen und fragt, ob es aktualisieren soll.
-Von Hand: *Einstellungen › Nach Updates suchen*.
+Du musst nie wieder hierher kommen: Overdrive prüft nach dem Start selbst, ob es etwas Neues gibt.
+Oder in der App: *Einstellungen › Nach Updates suchen* – ein Klick, Overdrive lädt, installiert und startet neu.
 
-Alle Versionen und Neuerungen: [Releases](https://github.com/realCINE/Overdrive/releases)
+Was sich wann geändert hat: [alle Versionen](https://github.com/realCINE/Overdrive/releases)
 
-## 💬 Hilfe
+## 💬 Fragen & Ideen
 
-Fragen, Fehler, Ideen: **hello@planigames.com** · [planigames.com](https://planigames.com)
+Fehler gefunden oder eine Idee? Schreib mir: **hello@planigames.com** · [planigames.com](https://planigames.com)
 
-© 2026 PLANIGAMES. Der Quellcode ist nicht öffentlich – dieses Repository enthält nur die fertigen Versionen.
+---
+
+Entwickelt von PLANIGAMES mit KI-Unterstützung.
+
+© 2026 PLANIGAMES · Privates Projekt, ohne Gewähr. Hier gibt es nur die fertige App – der Quellcode ist nicht öffentlich.
