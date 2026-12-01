@@ -8,7 +8,7 @@ OVERDRIVE ist ein privates Projekt. Ich baue es vor allem für mich selbst – a
 - 🔍 **Echter Einblick in deinen PC** – Temperaturen, Treiber, Diagnose, was bremst und warum
 - ⚡ **Einfaches Overclocking** – sichere Profile für deine Grafikkarte, mit einem Klick zurück
 - 🎙️ **Mikrofon perfekt einstellen** – Pegel, Rauschunterdrückung und Gate automatisch
-- 📷 **Webcam optimieren** – flüssige 30 FPS, kein Flimmern, Farb-Looks wie beim Film
+- 📷 **Webcam optimieren** – Kein Flimmern, Farb-Looks wie beim Film, Automatische Anpassungen
 - 🎮 **FPS-Overlay und Benchmark** für deine Spiele
 - 📺 **Stream Studio für Twitch** – Alerts, Chat, Ziele, Abspann und OBS-Einrichtung
 - 🌌 **Sieht dabei gut aus** – Glas-Look und animierte Hintergründe wie Nordlicht, Galaxie oder Synthwave
