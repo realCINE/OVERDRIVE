@@ -1,8 +1,8 @@
-# Overdrive
+# OVERDRIVE
 
 **Die All-in-one-PC-Software von PLANIGAMES.**
 
-Overdrive ist ein privates Projekt. Ich baue es vor allem für mich selbst – aber wenn du so etwas suchst, bist du hier richtig:
+OVERDRIVE ist ein privates Projekt. Ich baue es vor allem für mich selbst – aber wenn du so etwas suchst, bist du hier richtig:
 
 - 🧹 **Ein richtig guter Cleaner** – Speicherplatz freigeben, Reste und Caches weg, Autostart entrümpeln
 - 🔍 **Echter Einblick in deinen PC** – Temperaturen, Treiber, Diagnose, was bremst und warum
@@ -13,11 +13,9 @@ Overdrive ist ein privates Projekt. Ich baue es vor allem für mich selbst – a
 - 📺 **Stream Studio für Twitch** – Alerts, Chat, Ziele, Abspann und OBS-Einrichtung
 - 🌌 **Sieht dabei gut aus** – Glas-Look und animierte Hintergründe wie Nordlicht, Galaxie oder Synthwave
 
-Und das alles schlank: Overdrive frisst wenig Arbeitsspeicher und läuft auf Wunsch leise im Infobereich.
-
 ## ⬇️ Download
 
-**[Overdrive herunterladen (neueste Version)](https://github.com/realCINE/Overdrive/releases/latest/download/Overdrive.zip)**
+**[OVERDRIVE herunterladen (neueste Version)](https://github.com/realCINE/Overdrive/releases/latest/download/Overdrive.zip)**
 
 1. ZIP herunterladen und in einen Ordner entpacken (z. B. `Dokumente\Overdrive`).
 2. `Overdrive.exe` starten.
@@ -28,7 +26,7 @@ Weil die App (noch) nicht signiert ist, zeigt Windows eventuell „Unbekannter H
 
 ## 🔄 Updates
 
-Du musst nie wieder hierher kommen: Overdrive prüft nach dem Start selbst, ob es etwas Neues gibt.
+Du musst nie wieder hierher kommen: OVERDRIVE prüft nach dem Start selbst, ob es etwas Neues gibt.
 Oder in der App: *Einstellungen › Nach Updates suchen* – ein Klick, Overdrive lädt, installiert und startet neu.
 
 Was sich wann geändert hat: [alle Versionen](https://github.com/realCINE/Overdrive/releases)
